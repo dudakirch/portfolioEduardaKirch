@@ -152,6 +152,27 @@
     .growth-case p { font-size: .83rem; color: var(--gray); line-height: 1.7; }
     .growth-case .case-stats { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 12px; }
     .case-stat { font-size: .76rem; color: var(--gold-soft); font-weight: 500; }
+
+   /* FABER-CASTELL */
+    #faber { background: var(--navy); border-top: 1px solid var(--border); }
+    .faber-layout { display: grid; grid-template-columns: 1fr 1.3fr; gap: 80px; align-items: start; margin-top: 56px; }
+    .faber-tags { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 28px; }
+    .faber-list { list-style: none; display: grid; gap: 10px; margin-top: 10px; }
+    .faber-list li { font-size: .83rem; color: var(--gray); line-height: 1.7; padding-left: 18px; position: relative; }
+    .faber-list li::before { content: ''; position: absolute; left: 0; top: .8em; width: 8px; height: 1px; background: var(--gold); }
+    .faber-list strong { color: var(--white); font-weight: 500; }
+    .faber-gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2px; margin-top: 56px; max-width: 900px; }
+    .faber-item { background: var(--card); border: 1px solid var(--border); overflow: hidden; transition: transform .3s, border-color .3s; }
+    .faber-item:hover { transform: translateY(-4px); border-color: rgba(255,255,255,.15); }
+    .faber-img-wrap { overflow: hidden; background: #0c1022; }
+    .faber-img-video { aspect-ratio: 4/5; }
+    .faber-img-webinar { aspect-ratio: 9/10; }
+    .faber-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .faber-info { padding: 22px 26px; }
+    .faber-info .sector { font-size: .66rem; font-weight: 600; letter-spacing: .15em; text-transform: uppercase; color: var(--gold); margin-bottom: 7px; display: block; }
+    .faber-info h4 { font-size: .95rem; font-weight: 600; margin-bottom: 7px; }
+    .faber-info p { font-size: .8rem; color: var(--gray); line-height: 1.6; }
+    @media (max-width: 900px) { .faber-layout { grid-template-columns: 1fr; gap: 40px; } .faber-gallery { grid-template-columns: 1fr; } }
     
     /* LOGOS */
     #logos { background: var(--navy); }
