@@ -152,6 +152,79 @@
     .growth-case p { font-size: .83rem; color: var(--gray); line-height: 1.7; }
     .growth-case .case-stats { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 12px; }
     .case-stat { font-size: .76rem; color: var(--gold-soft); font-weight: 500; }
+
+<!-- ===== CASE: FABER-CASTELL / PLANTON ===== -->
+<section id="case-faber">
+  <style>
+    #case-faber { background: var(--navy); border-top: 1px solid var(--border); }
+    #case-faber .cf-tags { display: flex; flex-wrap: wrap; gap: 9px; margin: 28px 0 0; }
+    #case-faber .cf-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 2px; margin-top: 48px; }
+    #case-faber .cf-card { padding: 40px; background: var(--card); border: 1px solid var(--border); position: relative; overflow: hidden; }
+    #case-faber .cf-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(to right, var(--gold), transparent); }
+    #case-faber .cf-card h3 { font-family: 'Playfair Display', serif; font-size: 1.35rem; margin-bottom: 14px; }
+    #case-faber .cf-card p { font-size: .88rem; color: var(--gray); line-height: 1.8; }
+    #case-faber .cf-list { list-style: none; display: grid; gap: 14px; }
+    #case-faber .cf-list li { font-size: .88rem; color: var(--gray); line-height: 1.7; padding-left: 20px; position: relative; }
+    #case-faber .cf-list li::before { content: ''; position: absolute; left: 0; top: .7em; width: 8px; height: 1px; background: var(--gold); }
+    #case-faber .cf-list strong { color: var(--white); font-weight: 500; }
+    #case-faber .cf-sub { font-family: 'Playfair Display', serif; font-size: 1.35rem; margin: 64px 0 24px; }
+    #case-faber .cf-gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; max-width: 880px; }
+    #case-faber figure { margin: 0; }
+    #case-faber .cf-frame { width: 100%; border: 1px solid var(--border); border-radius: 2px; overflow: hidden; background: var(--navy-soft); }
+    #case-faber .cf-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    #case-faber .cf-frame.cf-video { aspect-ratio: 4/5; }
+    #case-faber .cf-frame.cf-webinar { aspect-ratio: 9/10; }
+    #case-faber figcaption { font-size: .78rem; color: var(--gray); margin-top: 12px; line-height: 1.6; }
+    @media (max-width: 800px) {
+      #case-faber .cf-grid, #case-faber .cf-gallery { grid-template-columns: 1fr; }
+      #case-faber .cf-card { padding: 28px; }
+    }
+  </style>
+
+  <div class="section-label">Case · Faber-Castell via Planton</div>
+  <h2 class="section-title">Plataforma Academy &amp; Comunicação de Ecossistema</h2>
+  <p class="section-sub">Comunicação e capacitação da rede de fornecedores da Faber-Castell dentro do projeto de sustentabilidade, com clareza técnica e alinhamento rigoroso à marca.</p>
+
+  <div class="cf-tags">
+    <span class="tag">Plataforma Academy</span>
+    <span class="tag">Vídeos educacionais</span>
+    <span class="tag">Webinars</span>
+    <span class="tag">E-mail marketing</span>
+    <span class="tag">Peças gráficas</span>
+  </div>
+
+  <div class="cf-grid">
+    <div class="cf-card">
+      <h3>O desafio</h3>
+      <p>Apoiar a Faber-Castell na comunicação e no engajamento da sua rede de fornecedores dentro do projeto de sustentabilidade, garantindo clareza técnica e alinhamento rigoroso à marca.</p>
+    </div>
+    <div class="cf-card">
+      <h3>A solução</h3>
+      <ul class="cf-list">
+        <li>Criação e estruturação do site/plataforma <strong>Academy</strong> voltada aos fornecedores.</li>
+        <li>Produção de <strong>vídeos explicativos e educacionais</strong> para capacitação.</li>
+        <li>Planejamento e execução de <strong>webinars</strong>, e-mails de convite e peças gráficas de apoio.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 class="cf-sub">Bastidores e entregas</h3>
+  <div class="cf-gallery">
+    <figure>
+      <div class="cf-frame cf-video">
+        <img src="faber-gravacao-video.jpg" alt="Bastidores da gravação de vídeo educacional para a Academy Faber-Castell" loading="lazy" style="object-position:center 40%">
+      </div>
+      <figcaption>Bastidores da gravação dos vídeos educacionais para fornecedores</figcaption>
+    </figure>
+    <figure>
+      <div class="cf-frame cf-webinar">
+        <img src="faber-webinar-ao-vivo.jpg" alt="Webinar ao vivo com a rede de fornecedores da Faber-Castell" loading="lazy">
+      </div>
+      <figcaption>Webinar ao vivo com a rede de fornecedores (133 participantes)</figcaption>
+    </figure>
+  </div>
+</section>
+<!-- ===== FIM DO CASE ===== -->
     
     /* LOGOS */
     #logos { background: var(--navy); }
